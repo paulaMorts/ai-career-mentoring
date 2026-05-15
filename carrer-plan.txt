@@ -1,0 +1,131 @@
+🧩 VISÃO DO DIA A DIA
+Como é o trabalho de um(a) Arquiteto(a) Front-end:
+
+Definir padrões de arquitetura para aplicações web
+
+Criar e manter design systems e bibliotecas compartilhadas
+
+Garantir performance, acessibilidade e escalabilidade
+
+Orientar o time sobre boas práticas de código
+
+Avaliar novas tecnologias e propor melhorias estruturais
+
+🧠 MAPA DE SKILLS
+CORE SKILLS (essenciais):
+Arquitetura de Componentes
+
+Design Systems
+
+Performance Web
+
+NICE-TO-HAVE (complementares):
+Acessibilidade Web
+
+CI/CD Front-end
+
+FERRAMENTAS E TECNOLOGIAS:
+React
+
+TypeScript
+
+Vite/Webpack
+
+📅 ROADMAP DE 90 DIAS
+ADAPTADO PARA: 10h/semana
+
+MÊS 1 – FUNDAMENTOS
+SEMANA 1-2:
+Estudar padrões de arquitetura front-end (Atomic Design, composição, containers/presentational)
+
+Revisar fundamentos avançados de JavaScript e TypeScript
+
+SEMANA 3-4:
+Criar componentes reutilizáveis com React
+
+Estudar princípios de design system (tokens, guidelines, documentação)
+
+MÊS 2 – PRÁTICA
+SEMANA 5-6:
+Implementar um mini design system com React + Storybook
+
+Criar pipeline de build com Vite ou Webpack
+
+SEMANA 7-8:
+Otimizar performance (lazy loading, memoization, code splitting)
+
+Estudar padrões de estado global (Zustand, Redux Toolkit, Jotai)
+
+MÊS 3 – PORTFÓLIO E PREPARAÇÃO
+SEMANA 9-10:
+Criar arquitetura completa de uma aplicação modular
+
+Documentar decisões arquiteturais (ADR)
+
+SEMANA 11-12:
+Finalizar projeto de portfólio
+
+Simular entrevistas técnicas e arquiteturais
+
+🚀 PROJETO DE PORTFÓLIO
+PROJETO: Design System + Aplicação Modular em React
+O QUE FAZER:
+Criar um design system completo (botões, inputs, tipografia, cores, tokens) e utilizá-lo em uma aplicação React modular com rotas, estado global e otimizações de performance.
+
+ENTREGÁVEIS:
+Biblioteca de componentes documentada no Storybook
+
+Aplicação React consumindo o design system
+
+Documentação arquitetural (ADR + diagramas)
+
+CRITÉRIOS DE ACEITAÇÃO:
+Componentes reutilizáveis e acessíveis
+
+Build otimizado e modular
+
+Documentação clara e profissional
+
+DICA:
+Use o Storybook como vitrine do seu trabalho — recrutadores adoram ver design systems bem organizados.
+
+💬 ROTEIRO DE ENTREVISTAS
+PERGUNTA 1: “Como você estrutura a arquitetura de um front-end moderno?”
+COMO RESPONDER:  
+Explique princípios (componentização, separação de responsabilidades, design system, estado global) e dê um exemplo real.
+
+PERGUNTA 2: “Como você garante performance em aplicações React?”
+COMO RESPONDER:  
+Fale sobre lazy loading, memoization, splitting, análise com Lighthouse.
+
+PERGUNTA 3: “O que é um design system e por que ele importa?”
+COMO RESPONDER:  
+Explique padronização, escalabilidade, consistência visual e produtividade do time.
+
+PERGUNTA 4: “Como você decide entre Redux, Zustand ou Context API?”
+COMO RESPONDER:  
+Mostre critérios: complexidade, escalabilidade, performance, time-to-market.
+
+PERGUNTA 5: “Como você lida com decisões arquiteturais?”
+COMO RESPONDER:  
+Fale sobre ADRs, trade-offs, documentação e alinhamento com o time.
+
+🎓 TRILHA DIO RECOMENDADA
+TRILHA: Formação Arquitetura Front-end com React
+POR QUE ESSA TRILHA:
+Ela cobre fundamentos avançados de React, padrões arquiteturais, componentização, performance e boas práticas — exatamente o que você precisa para crescer como arquiteto front-end.
+
+PRÓXIMOS PASSOS:
+Acesse dio.me
+
+Busque por “Formação Arquitetura Front-end”
+
+Inscreva-se gratuitamente
+
+Siga o cronograma junto com este roadmap
+
+✨ Seu plano está pronto!
+
+Constância vence intensidade. Comece pela Semana 1 e evolua no seu ritmo.
+
+Quer que eu gere também um plano de estudos semanal detalhado?
